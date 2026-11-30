@@ -79,6 +79,6 @@ To run locally, install `requirements.txt`, skip the Drive-mount cell and point 
 - Evaluate on an external MRI dataset
 - Move the shared training loop out of the notebooks into a small `src/` package
 
-## License
+## Data
 
-Code is MIT (see [LICENSE](LICENSE)). The dataset is not redistributed here and remains under its original license.
+The dataset is not redistributed here and remains under its original license.
